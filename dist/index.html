@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="HypotheekAI Kompas — een interactieve veiligheidstraining voor hypotheekadviseurs over ChatGPT, privacy, Wft, agents en betaaldata." />
+    <meta name="theme-color" content="#101b2d" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="AI Kompas" />
+    <title>HypotheekAI Kompas</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/app-icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app">Ga naar de inhoud</a>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <button class="brand" id="homeButton" aria-label="Naar startscherm">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img"><path d="M9 21 24 9l15 12v18a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V21Z"/><path d="M19 41V27h10v14"/><path d="m18 20 4 4 8-9"/></svg>
+        </span>
+        <span><strong>HypotheekAI</strong><small>Kompas</small></span>
+      </button>
+      <nav class="topnav" aria-label="Hoofdnavigatie">
+        <button data-view="play">Spel</button>
+        <button data-view="guide">Werkkaart</button>
+        <button data-view="facts">Wft-feiten</button>
+        <button data-view="sources">Bronnen</button>
+      </nav>
+      <button class="install-button" id="installButton" type="button" aria-label="HypotheekAI Kompas installeren">Installeer app</button>
+      <div class="score-pill" id="scorePill" aria-live="polite">
+        <span class="score-gem" aria-hidden="true">◆</span>
+        <span><strong id="topScore">0</strong><small>punten</small></span>
+      </div>
+      <button class="menu-button" id="menuButton" aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu openen">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <button data-action="install-app">Installeer app</button>
+      <button data-view="play">Spel</button>
+      <button data-view="guide">Werkkaart</button>
+      <button data-view="facts">Wft-feiten</button>
+      <button data-view="sources">Bronnen</button>
+    </div>
+
+    <main id="app" tabindex="-1"></main>
+
+    <footer>
+      <div><strong>HypotheekAI Kompas</strong><span>Leerhulp · geen juridisch advies of vervanging van Wft/PE-opleiding</span></div>
+      <span>Inhoud gecontroleerd op 12 december 2026</span>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
