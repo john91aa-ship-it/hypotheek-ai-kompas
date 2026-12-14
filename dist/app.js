@@ -305,7 +305,7 @@ const sources = [
 const ui = {
   nl: {
     navPlay: "Spel", navLabs: "Labs", navGuide: "Werkkaart", navFacts: "Wft-feiten", navSources: "Bronnen",
-    installShort: "Installeer app", footerDisclaimer: "Leerhulp · geen juridisch advies of vervanging van Wft/PE-opleiding", footerChecked: "Inhoud gecontroleerd op 12 december 2026",
+    installShort: "Installeer app", footerCreator: "Gemaakt door Jan Brink", footerDisclaimer: "Leerhulp · geen juridisch advies of vervanging van Wft/PE-opleiding", footerCopyright: "© 2026 Jan Brink. Alle rechten voorbehouden.", footerChecked: "Inhoud gecontroleerd op 12 december 2026",
     heroEyebrow: "Veilig adviseren met AI", heroTitleA: "Zie het risico.", heroTitleB: "Kies met verstand.",
     heroLead: "Een praktische game voor hypotheekadviseurs die ChatGPT en AI-agents slim willen inzetten — zonder klantdata, vakbekwaamheid of controle uit het oog te verliezen.",
     startChallenge: "Start de 12-minuten challenge", openLabs: "Open de AI-labs", openGuide: "Bekijk de werkkaart",
@@ -333,7 +333,7 @@ const ui = {
   },
   en: {
     navPlay: "Game", navLabs: "Labs", navGuide: "Field guide", navFacts: "Wft facts", navSources: "Sources",
-    installShort: "Install app", footerDisclaimer: "Learning aid · not legal advice or a substitute for Wft/PE training", footerChecked: "Content reviewed on 12 December 2026",
+    installShort: "Install app", footerCreator: "Created by Jan Brink", footerDisclaimer: "Learning aid · not legal advice or a substitute for Wft/PE training", footerCopyright: "© 2026 Jan Brink. All rights reserved.", footerChecked: "Content reviewed on 12 December 2026",
     heroEyebrow: "Safe mortgage advice with AI", heroTitleA: "Spot the risk.", heroTitleB: "Choose with care.",
     heroLead: "A practical game for mortgage advisers who want to use ChatGPT and AI agents effectively — without losing sight of client data, professional competence or human control.",
     startChallenge: "Start the 12-minute challenge", openLabs: "Open the AI labs", openGuide: "View the field guide",
