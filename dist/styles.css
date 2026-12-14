@@ -316,6 +316,8 @@ main { width: min(calc(100% - 32px), var(--max)); margin: 0 auto; min-height: ca
 footer { width: min(calc(100% - 32px), var(--max)); margin: 0 auto 25px; padding: 22px 4px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 20px; color: var(--muted); font-size: .8rem; }
 footer strong, footer span { display: block; }
 footer strong { color: var(--ink); }
+.footer-brand { display: grid; gap: 4px; }
+.footer-brand [data-i18n="footerCreator"] { color: var(--ink); font-weight: 700; }
 .toast { position: fixed; left: 50%; bottom: 25px; transform: translate(-50%,30px); opacity: 0; pointer-events: none; background: var(--ink); color: var(--white); padding: 11px 16px; border-radius: 11px; z-index: 50; box-shadow: var(--shadow); transition: .25s ease; font-size: .88rem; }
 .toast.show { transform: translate(-50%,0); opacity: 1; }
 
