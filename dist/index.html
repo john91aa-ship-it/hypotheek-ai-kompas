@@ -28,12 +28,17 @@
         <span><strong>HypotheekAI</strong><small>Kompas</small></span>
       </button>
       <nav class="topnav" aria-label="Hoofdnavigatie">
-        <button data-view="play">Spel</button>
-        <button data-view="guide">Werkkaart</button>
-        <button data-view="facts">Wft-feiten</button>
-        <button data-view="sources">Bronnen</button>
+        <button data-view="play" data-i18n="navPlay">Spel</button>
+        <button data-view="labs" data-i18n="navLabs">Labs</button>
+        <button data-view="guide" data-i18n="navGuide">Werkkaart</button>
+        <button data-view="facts" data-i18n="navFacts">Wft-feiten</button>
+        <button data-view="sources" data-i18n="navSources">Bronnen</button>
       </nav>
-      <button class="install-button" id="installButton" type="button" aria-label="HypotheekAI Kompas installeren">Installeer app</button>
+      <div class="language-toggle" role="group" aria-label="Taal / Language">
+        <button type="button" data-language="nl" aria-pressed="true">NL</button>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="install-button" id="installButton" type="button" data-i18n="installShort" aria-label="HypotheekAI Kompas installeren">Installeer app</button>
       <div class="score-pill" id="scorePill" aria-live="polite">
         <span class="score-gem" aria-hidden="true">◆</span>
         <span><strong id="topScore">0</strong><small>punten</small></span>
@@ -44,18 +49,20 @@
     </header>
 
     <div class="mobile-menu" id="mobileMenu" hidden>
-      <button data-action="install-app">Installeer app</button>
-      <button data-view="play">Spel</button>
-      <button data-view="guide">Werkkaart</button>
-      <button data-view="facts">Wft-feiten</button>
-      <button data-view="sources">Bronnen</button>
+      <div class="mobile-language"><button data-language="nl">Nederlands</button><button data-language="en">English</button></div>
+      <button data-action="install-app" data-i18n="installShort">Installeer app</button>
+      <button data-view="play" data-i18n="navPlay">Spel</button>
+      <button data-view="labs" data-i18n="navLabs">Labs</button>
+      <button data-view="guide" data-i18n="navGuide">Werkkaart</button>
+      <button data-view="facts" data-i18n="navFacts">Wft-feiten</button>
+      <button data-view="sources" data-i18n="navSources">Bronnen</button>
     </div>
 
     <main id="app" tabindex="-1"></main>
 
     <footer>
-      <div><strong>HypotheekAI Kompas</strong><span>Leerhulp · geen juridisch advies of vervanging van Wft/PE-opleiding</span></div>
-      <span>Inhoud gecontroleerd op 12 december 2026</span>
+      <div><strong>HypotheekAI Kompas</strong><span data-i18n="footerDisclaimer">Leerhulp · geen juridisch advies of vervanging van Wft/PE-opleiding</span></div>
+      <span data-i18n="footerChecked">Inhoud gecontroleerd op 12 december 2026</span>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>

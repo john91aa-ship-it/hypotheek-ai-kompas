@@ -10,6 +10,12 @@ Een interactieve, Nederlandstalige veiligheidstraining voor hypotheekadviseurs d
 - Actuele bronverwijzingen naar AFM, AP, NCSC, EU, PCI SSC en OpenAI
 - Resultaten worden uitsluitend lokaal in de browser opgeslagen
 - Installeerbaar als Progressive Web App (PWA), met offline app-shell
+- Volledig tweetalig: Nederlands en Engels
+- Zes interactieve AI Mortgage Labs met 18 begeleide praktijkopdrachten
+
+## AI Mortgage Labs
+
+De labs behandelen veilig promptontwerp, inkomensbewijs en broncontrole, agentrechten, begrijpelijke klantcommunicatie, bias bij kredietbeoordeling en incidentrespons. Elk lab volgt drie fasen: onderzoeken, bouwen en controleren.
 
 ## Lokaal bekijken
 

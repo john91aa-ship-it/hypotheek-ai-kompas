@@ -1,4 +1,4 @@
-const CACHE_NAME = "hypotheek-ai-kompas-v1";
+const CACHE_NAME = "hypotheek-ai-kompas-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
